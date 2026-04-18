@@ -28,7 +28,7 @@ app.include_router(router)
 def home():
     return {
         "message": "AI Data Analyst Backend Running 🚀",
-        "docs": "http://127.0.0.1:8000/docs"
+        "docs": "https://ai-data-analyst-backend-paiz.onrender.com/docs"
     }
 
 
